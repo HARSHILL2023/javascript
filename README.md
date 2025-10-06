@@ -1,0 +1,2 @@
+# javascript
+assigmnet of javascript
